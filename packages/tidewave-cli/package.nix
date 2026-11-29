@@ -6,14 +6,14 @@
 
 buildGoModule rec {
   pname = "tidewave-cli";
-  rev = "bd327bdb595bce3ef73d30c22bbdade6be48c17c";
+  rev = "3dceaa8a1c498ed1d733249bd0f420208adad624";
   version = "unstable-${builtins.substring 0 7 rev}";
 
   src = fetchFromGitHub {
     owner = "simplyvirgo";
     repo = "tidewave_cli";
     inherit rev;
-    hash = "sha256-yfTK9poc9Tqsc+KYSvMZdUlw9vkiueZZKCyhGugDLog=";
+    hash = "sha256-B96SqoBtkpK1lUhPWNubHsMR7yKmqWELqyxW1pAOc5o=";
   };
 
   # Module has no dependencies (go.mod has no require block).
