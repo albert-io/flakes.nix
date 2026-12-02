@@ -6,19 +6,19 @@
 
 buildGo127Module rec {
   pname = "honeybadger-mcp-server";
-  rev = "19473ae95e2d0d245024139187cfaa6312545244";
+  rev = "5d882f83bf3d83b5f7450895df7a8c3434e527a3";
   version = "unstable-${builtins.substring 0 7 rev}";
 
   src = fetchFromGitHub {
     owner = "honeybadger-io";
     repo = "honeybadger-mcp-server";
     inherit rev;
-    hash = "sha256-YUGGdJdQYLCYobRZg18S9PLuA4Z1iA3INLxMp5Qy8ac=";
+    hash = "sha256-okauErRO/SIuxICKDYGyG8ojHrsm3wv2RSOXc7xDGiw=";
   };
 
   subPackages = [ "cmd/honeybadger-mcp-server" ];
 
-  vendorHash = "sha256-8iKIVaTMSu7USLOX1/euXBnOK+NzVIVTdA2CiuxJJ/g=";
+  vendorHash = "sha256-QgKxKa3reE6QvkWD9PMcgCbg1ItzOOEurrH+lqqNiJ4=";
 
   ldflags = [
     "-s"
