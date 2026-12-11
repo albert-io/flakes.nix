@@ -8,20 +8,20 @@
 
 buildGoModule rec {
   pname = "depot";
-  version = "2.103.8";
+  version = "2.103.48";
 
   src = fetchFromGitHub {
     owner = "depot";
     repo = "cli";
     tag = "v${version}";
-    hash = "sha256-m8LRbIMeMTIKHiwxD+HyUORJxu3w+XXSvwu2UK0pIjw=";
+    hash = "sha256-fwXtoo+kxyglmIB2/qF6g39bW5dvXUez0UJre/+UD3g=";
   };
 
   nativeBuildInputs = [ installShellFiles ];
 
   subPackages = [ "cmd/depot" ];
 
-  vendorHash = "sha256-B2D4NWxbALa35vq5RIWGkxRCw2Bsfw8yR+DASHe5omU=";
+  vendorHash = "sha256-oKnIWpCckFYpAR+Pj7/f11Q9v9DP4rYd1O1XJ7AM6AU=";
 
   ldflags = [
     "-s"
