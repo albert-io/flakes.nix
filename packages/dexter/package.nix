@@ -8,19 +8,19 @@
 
 buildGoModule rec {
   pname = "dexter";
-  version = "0.7.2";
+  version = "0.8.2";
 
   src = fetchFromGitHub {
     owner = "remoteoss";
     repo = "dexter";
     tag = "v${version}";
-    hash = "sha256-4LAcV29ypn56UDt8RN+UdwR1ZMlGUixj+rwALo9a84g=";
+    hash = "sha256-XFcFH/kF+3D2zIu2xkagaV+0Q4kJMU8k9NwcCcpInOQ=";
   };
 
   nativeBuildInputs = [ installShellFiles ];
 
   proxyVendor = true;
-  vendorHash = "sha256-1mJ4HdDCsZl/g8F+L+NrW2ACuiHe2aSheJO/1XfKAb4=";
+  vendorHash = "sha256-HETWmlMx0bUp33z398IgRKgdiDSmxxqY2LHyk06+IpA=";
 
   postInstall = ''
     mv $out/bin/cmd $out/bin/dexter
